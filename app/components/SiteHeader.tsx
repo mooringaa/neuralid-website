@@ -44,8 +44,8 @@ export default function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Link href="/demo" className={`${buttonStyles.primary} hidden !py-2 sm:inline-flex`}>
-            Try the demo
+          <Link href={site.liveUrl} className={`${buttonStyles.primary} hidden !py-2 sm:inline-flex`}>
+            Live system
           </Link>
           <button
             type="button"
@@ -77,8 +77,8 @@ export default function SiteHeader() {
               </li>
             ))}
           </ul>
-          <Link href="/demo" onClick={() => setOpen(false)} className={`${buttonStyles.primary} w-full`}>
-            Try the demo
+          <Link href={site.liveUrl} onClick={() => setOpen(false)} className={`${buttonStyles.primary} w-full`}>
+            Live system
           </Link>
         </nav>
       )}

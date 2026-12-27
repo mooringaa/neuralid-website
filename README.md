@@ -1,6 +1,8 @@
-# NeuralID — Behavioral Cognitive Fingerprinting
+# NeuralID project website
 
-Marketing site and live demo for **NeuralID**, a research prototype that models *how* people solve problems (timing, revisions, pauses, error recovery) and turns it into an interpretable cognitive signature.
+Project web page of **NeuralID**, a senior design project on behavioral identity verification. It introduces the system, publishes the reports at `/documents` and keeps the early prototype demo at `/demo`.
+
+To publish a report, add its PDF to `public/documents` and set its `href` in `app/lib/documents.ts`. Do not publish versions that contain student ID numbers.
 
 Built with Next.js 16 (App Router), React 19, Tailwind CSS 4 and TypeScript.
 

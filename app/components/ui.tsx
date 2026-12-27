@@ -49,15 +49,17 @@ export function SectionHeading({
   eyebrow,
   title,
   children,
+  as: Heading = "h2",
 }: {
   eyebrow: string;
   title: string;
   children?: ReactNode;
+  as?: "h1" | "h2";
 }) {
   return (
     <div className="max-w-2xl">
       <div className="text-xs font-medium uppercase tracking-[0.2em] text-emerald-300/80">{eyebrow}</div>
-      <h2 className="mt-3 text-3xl font-semibold tracking-tight text-balance md:text-4xl">{title}</h2>
+      <Heading className="mt-3 text-3xl font-semibold tracking-tight text-balance md:text-4xl">{title}</Heading>
       {children && <p className="mt-4 text-base leading-relaxed text-white/65">{children}</p>}
     </div>
   );

@@ -27,16 +27,16 @@ export default function SiteFooter() {
           </ul>
         </div>
         <div>
-          <div className="text-xs font-medium uppercase tracking-wider text-white/40">Product</div>
+          <div className="text-xs font-medium uppercase tracking-wider text-white/40">Project</div>
           <ul className="mt-3 space-y-2 text-sm text-white/65">
             <li>
               <Link href="/demo" className="hover:text-white">
-                Interactive demo
+                Early prototype demo
               </Link>
             </li>
             <li>
-              <Link href="/#privacy" className="hover:text-white">
-                Privacy by design
+              <Link href="/documents" className="hover:text-white">
+                Reports and backlog
               </Link>
             </li>
           </ul>

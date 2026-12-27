@@ -16,14 +16,7 @@ export const metadata: Metadata = {
     template: `%s · ${site.name}`,
   },
   description: site.description,
-  keywords: [
-    "behavioral biometrics",
-    "cognitive fingerprinting",
-    "keystroke dynamics",
-    "problem-solving analytics",
-    "learning analytics",
-    "academic integrity",
-  ],
+  keywords: ["behavioral biometrics", "keystroke dynamics", "mouse dynamics", "identity verification"],
   openGraph: {
     type: "website",
     siteName: site.name,

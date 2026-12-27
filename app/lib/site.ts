@@ -1,19 +1,23 @@
 // Central place for site-wide settings. Edit these instead of hunting through pages.
 export const site = {
   name: "NeuralID",
-  tagline: "Behavioral Cognitive Fingerprinting",
+  tagline: "Behavioral identity verification",
   description:
-    "NeuralID models how people solve problems — timing, revisions, pauses and error recovery — and turns it into an interpretable cognitive signature.",
+    "NeuralID checks whether the person at the keyboard is the account owner by comparing typing, mouse and attention behavior with a personal profile.",
   // Set NEXT_PUBLIC_SITE_URL in your hosting provider (e.g. https://neuralid.app).
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   // Leave empty to hide the email link in the footer and contact section.
   contactEmail: "",
+  liveUrl: "https://neuralid.onrender.com",
+  repositoryUrl: "https://github.com/elfcetin/neuralid",
+  team: ["Elif Çetin", "İlhan Yusuf Güneş", "Onur Kaya", "Zümra Gönder"],
+  supervisor: "Mehmet Evren Coşkun",
 };
 
 export const navLinks = [
-  { href: "/#tech", label: "Technology" },
+  { href: "/#tests", label: "Tests" },
   { href: "/#how", label: "How it works" },
-  { href: "/#use", label: "Use cases" },
-  { href: "/#research", label: "Research" },
-  { href: "/#faq", label: "FAQ" },
+  { href: "/#privacy", label: "Privacy" },
+  { href: "/#team", label: "Team" },
+  { href: "/documents", label: "Documents" },
 ];
