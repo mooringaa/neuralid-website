@@ -109,7 +109,7 @@ export default function DemoConsole() {
     setEvents([]);
     setResult(null);
     setNow(0);
-    setStartedAt(performance.now());
+    setStartedAt(() => performance.now());
     requestAnimationFrame(() => textRef.current?.focus());
   }
 

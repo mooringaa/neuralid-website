@@ -9,7 +9,7 @@ export const documents: ProjectDocument[] = [
   },
   {
     title: "TODO / Backlog",
-    note: "Finished, open and planned work. Version of 28 December 2026.",
+    note: "Finished, open and planned work. Version of 30 December 2026.",
     href: "/documents/neuralid-backlog.pdf",
   },
   {
