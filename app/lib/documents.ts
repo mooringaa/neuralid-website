@@ -4,7 +4,8 @@ export type ProjectDocument = { title: string; note: string; href?: string };
 export const documents: ProjectDocument[] = [
   {
     title: "Final Report",
-    note: "Final design, test results and pilot. To be published on 31 December 2026.",
+    note: "Final design, test results, pilot and comparison on public data. Version of 30 December 2026.",
+    href: "/documents/neuralid-final-report.pdf",
   },
   {
     title: "TODO / Backlog",
